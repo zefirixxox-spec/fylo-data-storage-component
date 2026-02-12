@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+
+  <title>Frontend Mentor | Fylo data storage component</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="./css/style.css">
+  <link rel="stylesheet" href="./css/mobile.css">
+</head>
+
+<body class="raleway">
+
+  <div class="component">
+    <div class="controls">
+      <img src="./images/logo.svg" alt="">
+      <div>
+        <button><img src="./images/icon-document.svg" alt=""></button>
+        <button><img src="./images/icon-folder.svg" alt=""></button>
+        <button><img src="./images/icon-upload.svg" alt=""></button>
+      </div>
+    </div>
+    <div class="stats">
+      <div class="marker"><span>185</span><span>GB Left</span>
+        <div class="triangle"></div>
+      </div>
+
+      <p>You’ve used <span>815 GB</span> of your storage</p>
+      <div class="bar">
+        <!-- <div class="gradient" style="width: 81.5%;"> -->
+        <div class="gradient">
+          <div class="cicrle">
+            
+          </div>
+        </div>
+        <div class="start-value">0 GB</div>
+        <div class="end-value">1000 GB</div>
+      </div>
+
+
+    </div>
+
+  </div>
+  <script>
+    let w=50
+    document.querySelector(".gradient").style.width=`${w}%`
+  </script>
+</body>
+
+</html>
